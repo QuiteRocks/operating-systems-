@@ -1,0 +1,7 @@
+*.o
+*.out
+smallsh
+line_processor
+file_processor
+.DS_Store
+__MACOSX/
